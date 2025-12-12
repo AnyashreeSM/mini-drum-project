@@ -1,17 +1,12 @@
 body {
-  font-family: Arial, sans-serif;
+  font: 16px Arial, sans-serif;
   background: #222;
-  color: white;
+  color: #fff;
   height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
   margin: 0;
-}
-#drum-machine h1 {
-  text-align: center;      /* center the title */
-  margin-bottom: 20px;     /* space between h1 and drum pads */
-  font-size: 2rem;         /* optional: bigger font */
 }
 
 #drum-machine {
@@ -19,28 +14,32 @@ body {
   padding: 20px;
   border-radius: 12px;
   width: 350px;
-  box-shadow: 0 0 15px rgba(58, 20, 134, 0.4);
+  box-shadow: 0 0 15px rgba(58,20,134,0.4);
+  text-align: center;
+}
+
+#drum-machine h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
 }
 
 #pad-bank {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3,1fr);
   gap: 12px;
 }
 
 .drum-pad {
   background: #6418c8;
   padding: 25px;
-  text-align: center;
   font-size: 24px;
   border-radius: 8px;
   cursor: pointer;
   user-select: none;
   border: 2px solid #070505;
-  transition: 0.2s ease-in-out;
+  transition: 0.2s;
 }
 
-/* Click effect */
 .drum-pad:active {
   background: #ff9800;
   transform: scale(0.95);
@@ -51,7 +50,6 @@ body {
   background: #000;
   padding: 12px;
   border-radius: 6px;
-  text-align: center;
   font-size: 18px;
   letter-spacing: 1px;
 }
